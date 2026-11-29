@@ -161,13 +161,14 @@
 }
 
 .lots__card-list {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  display: flex;
+  flex-wrap: wrap;
   gap: 25px;
   list-style: none;
 }
 
 .lots__card-list-item {
+  width: 334px;
   min-height: 596px;
 }
 
